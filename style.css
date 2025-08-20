@@ -1,7 +1,27 @@
 :root{
-    --cor-fundo: #63b8b3;
-    --cor-principal: #447daf;
-    --cor-secundaria: #447daf;
-    --cor-destaque: #447daf;
-    --cor-texto:#447daf;
+    --cor-fundo: #df21805d;
+    --cor-principal: #6b0e5c;
+    --cor-secundaria: #ca41b3;
+    --cor-destaque: #e21474;
+    --cor-texto:#c72182;
+}
+
+body{
+    background-color: var(--cor-fundo);
+    color:var(--cor-texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.caixa-principal{
+   background-color: var(--cor-principal);
+   width: 90%;
+   text-align: center;
+   padding: 20px;
+}
+
+h1{
+    color: var(--cor-destaque);
 }
